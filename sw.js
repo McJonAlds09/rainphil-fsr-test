@@ -1,5 +1,5 @@
 /* Offline cache. build.py stamps the build id here and in index.html so each release installs a fresh, matching cache. */
-const BUILD = '1.9.77-TEST-20261225061151';
+const BUILD = '1.9.78-TEST-20261225061500';
 const PREFIX = /TEST/.test(BUILD) ? 'rainphil-fsrtest-' : 'rainphil-fsr-';   // a test copy on the same web address never clears the real app's offline files
 const CACHE = PREFIX + BUILD;
 const FILES = ['manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
